@@ -1,0 +1,62 @@
+{
+  "clean": {
+    "FC_SmoothL1": {
+      "PCK@0.2": 0.8914761904761904,
+      "EPE_px": 8.779128074645996,
+      "ms_per_img_gpu": 1.4453074932098389
+    },
+    "DSNT_WingBone": {
+      "PCK@0.2": 0.9052380952380953,
+      "EPE_px": 7.900394439697266,
+      "ms_per_img_gpu": 1.4491257667541504
+    },
+    "MediaPipe": {
+      "PCK@0.2_all": 0.7432857142857143,
+      "EPE_px_all": 13.33309268951416,
+      "PCK@0.2_detected_only": 0.8319327731092437,
+      "EPE_px_detected_only": 10.710039138793945,
+      "detection_rate": 0.867,
+      "ms_per_img_cpu": 30.19906973838806
+    }
+  },
+  "occlusion_15pct": {
+    "FC_SmoothL1": {
+      "PCK@0.2": 0.7195714285714285,
+      "EPE_px": 13.569574356079102,
+      "ms_per_img_gpu": 1.5814895629882812
+    },
+    "DSNT_WingBone": {
+      "PCK@0.2": 0.7427142857142857,
+      "EPE_px": 13.033053398132324,
+      "ms_per_img_gpu": 1.5870192050933838
+    },
+    "MediaPipe": {
+      "PCK@0.2_all": 0.4612857142857143,
+      "EPE_px_all": 22.32186508178711,
+      "PCK@0.2_detected_only": 0.6505802320928371,
+      "EPE_px_detected_only": 17.371177673339844,
+      "detection_rate": 0.595,
+      "ms_per_img_cpu": 28.312666177749634
+    }
+  },
+  "occlusion_30pct": {
+    "FC_SmoothL1": {
+      "PCK@0.2": 0.37476190476190474,
+      "EPE_px": 23.986948013305664,
+      "ms_per_img_gpu": 1.5766141414642334
+    },
+    "DSNT_WingBone": {
+      "PCK@0.2": 0.3981904761904762,
+      "EPE_px": 24.23459815979004,
+      "ms_per_img_gpu": 1.5719103813171387
+    },
+    "MediaPipe": {
+      "PCK@0.2_all": 0.19242857142857142,
+      "EPE_px_all": 31.702892303466797,
+      "PCK@0.2_detected_only": 0.2588943623426382,
+      "EPE_px_detected_only": 41.101566314697266,
+      "detection_rate": 0.174,
+      "ms_per_img_cpu": 24.980934619903564
+    }
+  }
+}
