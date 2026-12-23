@@ -1,0 +1,9 @@
+weights/
+*.zip
+.DS_Store
+__pycache__/
+report/figs_lite/
+report/*.html
+poster/*.html
+build_submission_docs.py
+make_poster_and_lite_report.py
